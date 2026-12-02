@@ -1,6 +1,6 @@
 {
   "name": "@ataraxydevelopers/webhook-testing-lab",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "A local signed webhook receiver and sender with replay and duplicate handling.",
   "type": "module",
   "engines": {
